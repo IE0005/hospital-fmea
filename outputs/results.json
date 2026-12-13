@@ -1,0 +1,112 @@
+{
+  "fmea": [
+    {
+      "failure_mode": "Frequent-readmission patient not identified",
+      "extra_los_days": 3.9,
+      "occurrence_pct": 20.0,
+      "S": 8,
+      "O": 7,
+      "D": 7,
+      "RPN": 392,
+      "RPN_after": 168
+    },
+    {
+      "failure_mode": "Multi-morbidity patient not identified",
+      "extra_los_days": 2.95,
+      "occurrence_pct": 3.1,
+      "S": 7,
+      "O": 5,
+      "D": 8,
+      "RPN": 280,
+      "RPN_after": 105
+    },
+    {
+      "failure_mode": "Malnutrition not screened / treated",
+      "extra_los_days": 1.9,
+      "occurrence_pct": 5.0,
+      "S": 6,
+      "O": 5,
+      "D": 7,
+      "RPN": 210,
+      "RPN_after": 90
+    },
+    {
+      "failure_mode": "Psychiatric needs delay discharge",
+      "extra_los_days": 2.09,
+      "occurrence_pct": 4.9,
+      "S": 7,
+      "O": 5,
+      "D": 6,
+      "RPN": 210,
+      "RPN_after": 105
+    },
+    {
+      "failure_mode": "Blood disorder complication",
+      "extra_los_days": 1.89,
+      "occurrence_pct": 8.0,
+      "S": 6,
+      "O": 6,
+      "D": 5,
+      "RPN": 180,
+      "RPN_after": 108
+    },
+    {
+      "failure_mode": "Pneumonia recovery delayed",
+      "extra_los_days": 1.64,
+      "occurrence_pct": 3.9,
+      "S": 6,
+      "O": 5,
+      "D": 6,
+      "RPN": 180,
+      "RPN_after": 90
+    },
+    {
+      "failure_mode": "Renal disease needs not coordinated",
+      "extra_los_days": 2.14,
+      "occurrence_pct": 3.6,
+      "S": 7,
+      "O": 5,
+      "D": 5,
+      "RPN": 175,
+      "RPN_after": 105
+    },
+    {
+      "failure_mode": "Substance dependence delays discharge",
+      "extra_los_days": 1.43,
+      "occurrence_pct": 6.3,
+      "S": 5,
+      "O": 5,
+      "D": 6,
+      "RPN": 150,
+      "RPN_after": 75
+    },
+    {
+      "failure_mode": "Low hematocrit (anemia) not managed",
+      "extra_los_days": 1.56,
+      "occurrence_pct": 9.8,
+      "S": 6,
+      "O": 6,
+      "D": 4,
+      "RPN": 144,
+      "RPN_after": 72
+    },
+    {
+      "failure_mode": "Abnormal BUN not acted on",
+      "extra_los_days": 1.62,
+      "occurrence_pct": 9.3,
+      "S": 6,
+      "O": 6,
+      "D": 4,
+      "RPN": 144,
+      "RPN_after": 72
+    }
+  ],
+  "total_rpn_before": 2065,
+  "total_rpn_after": 990,
+  "action_priority_S_ge_7": [
+    "Frequent-readmission patient not identified",
+    "Multi-morbidity patient not identified",
+    "Psychiatric needs delay discharge",
+    "Renal disease needs not coordinated"
+  ]
+}
